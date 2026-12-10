@@ -10,33 +10,223 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AreasDothtmlRouteImport } from './routes/areas[.]html'
+import { Route as BookDothtmlRouteImport } from './routes/book[.]html'
+import { Route as CommercialDothtmlRouteImport } from './routes/commercial[.]html'
+import { Route as ContactDothtmlRouteImport } from './routes/contact[.]html'
+import { Route as FaqDothtmlRouteImport } from './routes/faq[.]html'
+import { Route as LaundryAmarsingChowkDothtmlRouteImport } from './routes/laundry-amarsing-chowk[.]html'
+import { Route as LaundryBuddhaChowkDothtmlRouteImport } from './routes/laundry-buddha-chowk[.]html'
+import { Route as LaundryKajipokharaiDothtmlRouteImport } from './routes/laundry-kajipokharai[.]html'
+import { Route as LaundryMiyapatanDothtmlRouteImport } from './routes/laundry-miyapatan[.]html'
+import { Route as LaundryNayagaunDothtmlRouteImport } from './routes/laundry-nayagaun[.]html'
+import { Route as LaundryRambazaarDothtmlRouteImport } from './routes/laundry-rambazaar[.]html'
+import { Route as LaundryRamghatDothtmlRouteImport } from './routes/laundry-ramghat[.]html'
+import { Route as LaundrySosVillageDothtmlRouteImport } from './routes/laundry-sos-village[.]html'
+import { Route as PricingDothtmlRouteImport } from './routes/pricing[.]html'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AreasDothtmlRoute = AreasDothtmlRouteImport.update({
+  id: '/areas.html',
+  path: '/areas.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BookDothtmlRoute = BookDothtmlRouteImport.update({
+  id: '/book.html',
+  path: '/book.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CommercialDothtmlRoute = CommercialDothtmlRouteImport.update({
+  id: '/commercial.html',
+  path: '/commercial.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactDothtmlRoute = ContactDothtmlRouteImport.update({
+  id: '/contact.html',
+  path: '/contact.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqDothtmlRoute = FaqDothtmlRouteImport.update({
+  id: '/faq.html',
+  path: '/faq.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LaundryAmarsingChowkDothtmlRoute =
+  LaundryAmarsingChowkDothtmlRouteImport.update({
+    id: '/laundry-amarsing-chowk.html',
+    path: '/laundry-amarsing-chowk.html',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const LaundryBuddhaChowkDothtmlRoute =
+  LaundryBuddhaChowkDothtmlRouteImport.update({
+    id: '/laundry-buddha-chowk.html',
+    path: '/laundry-buddha-chowk.html',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const LaundryKajipokharaiDothtmlRoute =
+  LaundryKajipokharaiDothtmlRouteImport.update({
+    id: '/laundry-kajipokharai.html',
+    path: '/laundry-kajipokharai.html',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const LaundryMiyapatanDothtmlRoute = LaundryMiyapatanDothtmlRouteImport.update({
+  id: '/laundry-miyapatan.html',
+  path: '/laundry-miyapatan.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LaundryNayagaunDothtmlRoute = LaundryNayagaunDothtmlRouteImport.update({
+  id: '/laundry-nayagaun.html',
+  path: '/laundry-nayagaun.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LaundryRambazaarDothtmlRoute = LaundryRambazaarDothtmlRouteImport.update({
+  id: '/laundry-rambazaar.html',
+  path: '/laundry-rambazaar.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LaundryRamghatDothtmlRoute = LaundryRamghatDothtmlRouteImport.update({
+  id: '/laundry-ramghat.html',
+  path: '/laundry-ramghat.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LaundrySosVillageDothtmlRoute =
+  LaundrySosVillageDothtmlRouteImport.update({
+    id: '/laundry-sos-village.html',
+    path: '/laundry-sos-village.html',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PricingDothtmlRoute = PricingDothtmlRouteImport.update({
+  id: '/pricing.html',
+  path: '/pricing.html',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/areas.html': typeof AreasDothtmlRoute
+  '/book.html': typeof BookDothtmlRoute
+  '/commercial.html': typeof CommercialDothtmlRoute
+  '/contact.html': typeof ContactDothtmlRoute
+  '/faq.html': typeof FaqDothtmlRoute
+  '/laundry-amarsing-chowk.html': typeof LaundryAmarsingChowkDothtmlRoute
+  '/laundry-buddha-chowk.html': typeof LaundryBuddhaChowkDothtmlRoute
+  '/laundry-kajipokharai.html': typeof LaundryKajipokharaiDothtmlRoute
+  '/laundry-miyapatan.html': typeof LaundryMiyapatanDothtmlRoute
+  '/laundry-nayagaun.html': typeof LaundryNayagaunDothtmlRoute
+  '/laundry-rambazaar.html': typeof LaundryRambazaarDothtmlRoute
+  '/laundry-ramghat.html': typeof LaundryRamghatDothtmlRoute
+  '/laundry-sos-village.html': typeof LaundrySosVillageDothtmlRoute
+  '/pricing.html': typeof PricingDothtmlRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/areas.html': typeof AreasDothtmlRoute
+  '/book.html': typeof BookDothtmlRoute
+  '/commercial.html': typeof CommercialDothtmlRoute
+  '/contact.html': typeof ContactDothtmlRoute
+  '/faq.html': typeof FaqDothtmlRoute
+  '/laundry-amarsing-chowk.html': typeof LaundryAmarsingChowkDothtmlRoute
+  '/laundry-buddha-chowk.html': typeof LaundryBuddhaChowkDothtmlRoute
+  '/laundry-kajipokharai.html': typeof LaundryKajipokharaiDothtmlRoute
+  '/laundry-miyapatan.html': typeof LaundryMiyapatanDothtmlRoute
+  '/laundry-nayagaun.html': typeof LaundryNayagaunDothtmlRoute
+  '/laundry-rambazaar.html': typeof LaundryRambazaarDothtmlRoute
+  '/laundry-ramghat.html': typeof LaundryRamghatDothtmlRoute
+  '/laundry-sos-village.html': typeof LaundrySosVillageDothtmlRoute
+  '/pricing.html': typeof PricingDothtmlRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/areas.html': typeof AreasDothtmlRoute
+  '/book.html': typeof BookDothtmlRoute
+  '/commercial.html': typeof CommercialDothtmlRoute
+  '/contact.html': typeof ContactDothtmlRoute
+  '/faq.html': typeof FaqDothtmlRoute
+  '/laundry-amarsing-chowk.html': typeof LaundryAmarsingChowkDothtmlRoute
+  '/laundry-buddha-chowk.html': typeof LaundryBuddhaChowkDothtmlRoute
+  '/laundry-kajipokharai.html': typeof LaundryKajipokharaiDothtmlRoute
+  '/laundry-miyapatan.html': typeof LaundryMiyapatanDothtmlRoute
+  '/laundry-nayagaun.html': typeof LaundryNayagaunDothtmlRoute
+  '/laundry-rambazaar.html': typeof LaundryRambazaarDothtmlRoute
+  '/laundry-ramghat.html': typeof LaundryRamghatDothtmlRoute
+  '/laundry-sos-village.html': typeof LaundrySosVillageDothtmlRoute
+  '/pricing.html': typeof PricingDothtmlRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/areas.html'
+    | '/book.html'
+    | '/commercial.html'
+    | '/contact.html'
+    | '/faq.html'
+    | '/laundry-amarsing-chowk.html'
+    | '/laundry-buddha-chowk.html'
+    | '/laundry-kajipokharai.html'
+    | '/laundry-miyapatan.html'
+    | '/laundry-nayagaun.html'
+    | '/laundry-rambazaar.html'
+    | '/laundry-ramghat.html'
+    | '/laundry-sos-village.html'
+    | '/pricing.html'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/areas.html'
+    | '/book.html'
+    | '/commercial.html'
+    | '/contact.html'
+    | '/faq.html'
+    | '/laundry-amarsing-chowk.html'
+    | '/laundry-buddha-chowk.html'
+    | '/laundry-kajipokharai.html'
+    | '/laundry-miyapatan.html'
+    | '/laundry-nayagaun.html'
+    | '/laundry-rambazaar.html'
+    | '/laundry-ramghat.html'
+    | '/laundry-sos-village.html'
+    | '/pricing.html'
+  id:
+    | '__root__'
+    | '/'
+    | '/areas.html'
+    | '/book.html'
+    | '/commercial.html'
+    | '/contact.html'
+    | '/faq.html'
+    | '/laundry-amarsing-chowk.html'
+    | '/laundry-buddha-chowk.html'
+    | '/laundry-kajipokharai.html'
+    | '/laundry-miyapatan.html'
+    | '/laundry-nayagaun.html'
+    | '/laundry-rambazaar.html'
+    | '/laundry-ramghat.html'
+    | '/laundry-sos-village.html'
+    | '/pricing.html'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AreasDothtmlRoute: typeof AreasDothtmlRoute
+  BookDothtmlRoute: typeof BookDothtmlRoute
+  CommercialDothtmlRoute: typeof CommercialDothtmlRoute
+  ContactDothtmlRoute: typeof ContactDothtmlRoute
+  FaqDothtmlRoute: typeof FaqDothtmlRoute
+  LaundryAmarsingChowkDothtmlRoute: typeof LaundryAmarsingChowkDothtmlRoute
+  LaundryBuddhaChowkDothtmlRoute: typeof LaundryBuddhaChowkDothtmlRoute
+  LaundryKajipokharaiDothtmlRoute: typeof LaundryKajipokharaiDothtmlRoute
+  LaundryMiyapatanDothtmlRoute: typeof LaundryMiyapatanDothtmlRoute
+  LaundryNayagaunDothtmlRoute: typeof LaundryNayagaunDothtmlRoute
+  LaundryRambazaarDothtmlRoute: typeof LaundryRambazaarDothtmlRoute
+  LaundryRamghatDothtmlRoute: typeof LaundryRamghatDothtmlRoute
+  LaundrySosVillageDothtmlRoute: typeof LaundrySosVillageDothtmlRoute
+  PricingDothtmlRoute: typeof PricingDothtmlRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +238,123 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/areas.html': {
+      id: '/areas.html'
+      path: '/areas.html'
+      fullPath: '/areas.html'
+      preLoaderRoute: typeof AreasDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/book.html': {
+      id: '/book.html'
+      path: '/book.html'
+      fullPath: '/book.html'
+      preLoaderRoute: typeof BookDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/commercial.html': {
+      id: '/commercial.html'
+      path: '/commercial.html'
+      fullPath: '/commercial.html'
+      preLoaderRoute: typeof CommercialDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact.html': {
+      id: '/contact.html'
+      path: '/contact.html'
+      fullPath: '/contact.html'
+      preLoaderRoute: typeof ContactDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq.html': {
+      id: '/faq.html'
+      path: '/faq.html'
+      fullPath: '/faq.html'
+      preLoaderRoute: typeof FaqDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/laundry-amarsing-chowk.html': {
+      id: '/laundry-amarsing-chowk.html'
+      path: '/laundry-amarsing-chowk.html'
+      fullPath: '/laundry-amarsing-chowk.html'
+      preLoaderRoute: typeof LaundryAmarsingChowkDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/laundry-buddha-chowk.html': {
+      id: '/laundry-buddha-chowk.html'
+      path: '/laundry-buddha-chowk.html'
+      fullPath: '/laundry-buddha-chowk.html'
+      preLoaderRoute: typeof LaundryBuddhaChowkDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/laundry-kajipokharai.html': {
+      id: '/laundry-kajipokharai.html'
+      path: '/laundry-kajipokharai.html'
+      fullPath: '/laundry-kajipokharai.html'
+      preLoaderRoute: typeof LaundryKajipokharaiDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/laundry-miyapatan.html': {
+      id: '/laundry-miyapatan.html'
+      path: '/laundry-miyapatan.html'
+      fullPath: '/laundry-miyapatan.html'
+      preLoaderRoute: typeof LaundryMiyapatanDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/laundry-nayagaun.html': {
+      id: '/laundry-nayagaun.html'
+      path: '/laundry-nayagaun.html'
+      fullPath: '/laundry-nayagaun.html'
+      preLoaderRoute: typeof LaundryNayagaunDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/laundry-rambazaar.html': {
+      id: '/laundry-rambazaar.html'
+      path: '/laundry-rambazaar.html'
+      fullPath: '/laundry-rambazaar.html'
+      preLoaderRoute: typeof LaundryRambazaarDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/laundry-ramghat.html': {
+      id: '/laundry-ramghat.html'
+      path: '/laundry-ramghat.html'
+      fullPath: '/laundry-ramghat.html'
+      preLoaderRoute: typeof LaundryRamghatDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/laundry-sos-village.html': {
+      id: '/laundry-sos-village.html'
+      path: '/laundry-sos-village.html'
+      fullPath: '/laundry-sos-village.html'
+      preLoaderRoute: typeof LaundrySosVillageDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pricing.html': {
+      id: '/pricing.html'
+      path: '/pricing.html'
+      fullPath: '/pricing.html'
+      preLoaderRoute: typeof PricingDothtmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AreasDothtmlRoute: AreasDothtmlRoute,
+  BookDothtmlRoute: BookDothtmlRoute,
+  CommercialDothtmlRoute: CommercialDothtmlRoute,
+  ContactDothtmlRoute: ContactDothtmlRoute,
+  FaqDothtmlRoute: FaqDothtmlRoute,
+  LaundryAmarsingChowkDothtmlRoute: LaundryAmarsingChowkDothtmlRoute,
+  LaundryBuddhaChowkDothtmlRoute: LaundryBuddhaChowkDothtmlRoute,
+  LaundryKajipokharaiDothtmlRoute: LaundryKajipokharaiDothtmlRoute,
+  LaundryMiyapatanDothtmlRoute: LaundryMiyapatanDothtmlRoute,
+  LaundryNayagaunDothtmlRoute: LaundryNayagaunDothtmlRoute,
+  LaundryRambazaarDothtmlRoute: LaundryRambazaarDothtmlRoute,
+  LaundryRamghatDothtmlRoute: LaundryRamghatDothtmlRoute,
+  LaundrySosVillageDothtmlRoute: LaundrySosVillageDothtmlRoute,
+  PricingDothtmlRoute: PricingDothtmlRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
